@@ -1,0 +1,22 @@
+/* h2 {
+    border: 1px solid red;
+    width: 50%;
+    display: flex;
+    justify-content: space-between;
+}
+h2 span {
+    background-color: blue;
+
+} */
+ h1 {
+  border: 1px solid red;
+  width: 50%;
+  display: flex;
+  justify-content: space-between;
+}
+
+h1 span {
+  background-color: blue;
+  color: white; /* optional, for contrast */
+  padding: 4px;
+}
